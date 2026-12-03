@@ -1,12 +1,12 @@
 {
-    "version": "2.1.2",
+    "version": "2.1.3",
     "architecture": {
         "64bit": {
             "url": "https://assets.foundry.crowdstrike.com/cli/latest/foundry_Windows_x86_64.zip",
             "bin": [
                 "foundry.exe"
             ],
-            "hash": "91247bca7349b3d6e6ccb224d8cbb01515c948ac8f1cf32afb4a973921140551"
+            "hash": "9179b8f0087a6319f4adbe0734d8a7b39d34aad73dd0111eba9ed4689c4dad6e"
         }
     }
 }
